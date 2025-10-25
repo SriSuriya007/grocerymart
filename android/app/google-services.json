@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708718228323",
+    "project_id": "grocerymart-f7f6a",
+    "storage_bucket": "grocerymart-f7f6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708718228323:android:8b1f7cf99080ec6fbd9956",
+        "android_client_info": {
+          "package_name": "com.example.grocerymart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9GGErfoHPXRqB_rlqVzK_E3fcVWeNiPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
